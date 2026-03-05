@@ -1,0 +1,6 @@
+Prompt AI to generate a Student Profile Card with:
+○ Name
+○ Stream
+○ Short bio
+○ Profile image placeholder
+write a html and css code
